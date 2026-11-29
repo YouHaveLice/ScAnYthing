@@ -17,9 +17,11 @@ Key Features:
 # Installation & Setup (macOS)
 
 1. Unzip & Move: Double-click ScAnYthing.zip to extract ScAnYthing.app, then drag it into your Applications folder.
-2. Install pywebview (One-Time Setup): Open Terminal and run:bash
-pip3 install pywebview
-Use code with caution.
-(If macOS prompts you to install Command Line Developer Tools, click Install and re-run the command once it finishes.)
+2. **Install `pywebview` (One-Time Setup):** Open **Terminal** and run:
+   ```bash
+   pip3 install pywebview
+   ```
+   *(If macOS prompts you to install Command Line Developer Tools, click **Install** and re-run the command once it finishes.)*
+
 3. First Launch (Bypass Gatekeeper): Since this is an unsigned indie app, Right-Click (or Control-Click) ScAnYthing.app in Applications and choose Open -> Open the very first time. After that, you can double-click it or launch it from Spotlight/Dock normally.
 4. Start Scanning: Plug in any USB or Bluetooth barcode scanner (or type a barcode number manually) and press Enter.
