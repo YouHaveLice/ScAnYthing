@@ -2,10 +2,15 @@
 Scan anything—instant barcode lookup, product photo gallery, and local catalog for macOS.
 
 ScAnYthing is a lightweight, native-feeling macOS barcode scanner and visual inventory app built for USB/Bluetooth barcode scanners or manual entry. Scan any UPC, EAN, or product barcode to automatically detect the product name, fetch a crisp product photo, and save it into a searchable dark-mode gallery—with zero subscriptions and zero paid API keys.
+
 Key Features:
+
 • Instant Auto-Detection: Automatically identifies clean product names from Google Search and fetches matching product thumbnails from Yahoo Images in the background.
+
 • Dark-Mode Visual Gallery: Every scanned item is saved into a live, filterable thumbnail grid so you can browse, edit, or re-select your gear at a glance.
+
 • Peekable Search Tabs: Toggle the underlying Google and Yahoo search windows anytime with a single click (Show Tabs / Hide Tabs).
+
 • 100% Local & Free: Stores your catalog locally as JSON with no cloud accounts, rate-limited APIs, or monthly fees.
 
 
