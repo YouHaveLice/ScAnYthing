@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id);
 const STORE="scanything-pos-v1";
-const money=n=>new Intl.NumberFormat(undefined,{style:"currency",currency:"USD"}).format(Number(n)||0);
+const money=n=>new Intl.NumberFormat(undefined,{style:"currency",currency:"CAD"}).format(Number(n)||0);
 const uid=()=>Math.random().toString(36).slice(2,10);
 let state=load();
 let cart={};
