@@ -1,25 +1,32 @@
 # ScAnYthing
 
-**Scan anything**. ScAnYthing is a barcode scanning and visual inventory project.
+**Scan anything**—instant barcode lookup, product photo gallery, and local catalog for macOS.
 
-## ScAnYthing POS
+ScAnYthing is a lightweight, native-feeling macOS barcode scanner and visual inventory app built for USB/Bluetooth barcode scanners or manual entry. Scan any UPC, EAN, or product barcode to automatically detect the product name, fetch a crisp product photo, and save it into a searchable dark-mode gallery—with zero subscriptions and zero paid API keys.
 
-A new, lightweight POS interface is being developed in `/pos`. It is a responsive, installable web app designed as the first stage toward a custom POS experience.
+---
 
-### Run it
+## ✨ Key Features
 
-Open `pos/index.html` in a modern browser, or serve the `pos` folder over HTTP for full PWA/offline support.
+* **Instant Barcode Lookup:** Quickly scan any UPC, EAN, or product barcode to fetch accurate product names.
+* **Product Photo Gallery:** Automatically pulls clean product images and organizes your items into a sleek, dark-mode local catalog.
+* **Hardware & Manual Support:** Seamlessly works with external USB/Bluetooth barcode scanners as well as manual typing.
+* **Local & Free:** Your catalog stays locally on your Mac with zero subscriptions, accounts, or paid API keys required.
 
-### Current features
+---
 
-- Barcode scanner input (USB/Bluetooth scanners that type as a keyboard and press Enter)
-- Product catalog with barcode, price, and stock
-- Touch-friendly checkout basket and quantity controls
-- Tax setting
-- Demo checkout with stock deduction
-- Printable receipts and CSV sales export
-- Local device storage and service-worker app-shell caching
+## 📦 Installation (macOS)
 
-**Important:** This is an early prototype. Data is stored in the browser on the device and is not synced or backed up. Checkout is a demo and does not process card payments. Compatibility with the HC POS0901-E hardware and its stock operating system has not yet been established.
+1. Go to the **[Releases](https://github.com/YouHaveLice/ScAnYthing/releases)** page on the right side of this repository.
+2. Download the latest `.dmg` installer file from the **Assets** section.
+3. Double-click the downloaded `.dmg` file to mount the disk image.
+4. Drag **ScAnYthing** into your **Applications** folder.
+5. Open the app and start scanning! *(Note: If macOS warns about an app from an unidentified developer, right-click the app in Applications and select **Open**).*
 
-The original macOS app description is preserved in the project history and release notes.
+---
+
+## 🚀 Usage
+
+1. Launch **ScAnYthing**.
+2. Connect your USB or Bluetooth barcode scanner (or click the input field for manual entry).
+3. Scan an item's barcode—the app will automatically look up the item, grab a photo, and add it to your searchable visual inventory.
