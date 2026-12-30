@@ -10,6 +10,10 @@ A new, lightweight POS interface is being developed in `/pos`. It is a responsiv
 
 Open `pos/index.html` in a modern browser, or serve the `pos` folder over HTTP for full PWA/offline support.
 
+### Register development update
+
+The development branch adds a cash checkout screen with change calculation, external-terminal payment recording, and JSON backup/restore. External terminal payments are recorded only; no payment is processed by this app.
+
 ### Current features
 
 - Barcode scanner input (USB/Bluetooth scanners that type as a keyboard and press Enter)
